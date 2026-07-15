@@ -1,0 +1,746 @@
+/* =====================================
+   Student Performance Prediction
+   Professional CSS v3.0
+===================================== */
+
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   Global Style
+=========================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
+    min-height:100vh;
+
+    transition:.4s;
+
+}
+
+/* ===========================
+   Dark Mode
+=========================== */
+
+body.dark-mode{
+
+    background:#121212;
+
+    color:#ffffff;
+
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.navbar-brand{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   Headings
+=========================== */
+
+h1,h2,h3,h4,h5{
+
+    font-weight:700;
+
+}
+
+p{
+
+    font-size:16px;
+
+}
+/* part2 */
+/* ===========================
+   Cards
+=========================== */
+
+.card{
+
+    background:rgba(255,255,255,.95);
+
+    border:none;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.25);
+
+}
+
+body.dark-mode .card{
+
+    background:#1e1e1e;
+
+    color:#ffffff;
+
+}
+
+/* ===========================
+   Login Card
+=========================== */
+
+.login-card{
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+   Main Prediction Card
+=========================== */
+
+.main-card{
+
+    max-width:700px;
+
+    margin:auto;
+
+    border-radius:20px;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn{
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+.btn-primary{
+
+    background:#0d6efd;
+
+}
+
+.btn-success{
+
+    background:#198754;
+
+}
+
+.btn-danger{
+
+    background:#dc3545;
+
+}
+
+.btn-warning{
+
+    color:#000;
+
+}
+
+/* ===========================
+   Form Controls
+=========================== */
+
+.form-control{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    border:1px solid #ced4da;
+
+    transition:.3s;
+
+}
+
+.form-control:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 10px rgba(13,110,253,.25);
+
+}
+
+body.dark-mode .form-control{
+
+    background:#2b2b2b;
+
+    color:#ffffff;
+
+    border:1px solid #555;
+
+}
+
+body.dark-mode .form-control::placeholder{
+
+    color:#bbbbbb;
+
+}
+/* part3 */
+/* ===========================
+   Tables
+=========================== */
+
+.table{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    background:#ffffff;
+
+}
+
+.table thead{
+
+    background:#0d6efd;
+
+    color:#ffffff;
+
+    text-align:center;
+
+}
+
+.table td{
+
+    vertical-align:middle;
+
+    text-align:center;
+
+}
+
+.table-hover tbody tr:hover{
+
+    background:#e9f5ff;
+
+    transition:.3s;
+
+}
+
+body.dark-mode .table{
+
+    background:#1f1f1f;
+
+    color:#ffffff;
+
+}
+
+body.dark-mode .table td,
+
+body.dark-mode .table th{
+
+    color:#ffffff;
+
+    border-color:#444;
+
+}
+
+body.dark-mode .table-hover tbody tr:hover{
+
+    background:#333333;
+
+}
+
+/* ===========================
+   Dashboard Cards
+=========================== */
+
+.card h2{
+
+    font-size:32px;
+
+    font-weight:bold;
+
+}
+
+.card h5{
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   Badges
+=========================== */
+
+.badge{
+
+    font-size:15px;
+
+    padding:8px 14px;
+
+    border-radius:10px;
+
+}
+
+/* ===========================
+   Alerts
+=========================== */
+
+.alert{
+
+    border-radius:15px;
+
+    font-weight:600;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+/* ===========================
+   Images
+=========================== */
+
+img{
+
+    border-radius:15px;
+
+    max-width:100%;
+
+    transition:.3s;
+
+}
+
+img:hover{
+
+    transform:scale(1.02);
+
+}
+
+/* ===========================
+   Leaderboard
+=========================== */
+
+.table tbody tr:nth-child(1){
+
+    background:#fff3cd;
+
+    font-weight:bold;
+
+}
+
+.table tbody tr:nth-child(2){
+
+    background:#f8f9fa;
+
+    font-weight:bold;
+
+}
+
+.table tbody tr:nth-child(3){
+
+    background:#fce5cd;
+
+    font-weight:bold;
+
+}
+/* part4 */
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    margin-top:60px;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:#ffffff;
+
+    background:rgba(0,0,0,.15);
+
+    backdrop-filter:blur(12px);
+
+    border-top:2px solid rgba(255,255,255,.2);
+
+}
+
+footer h3{
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    margin:5px 0;
+
+    font-size:15px;
+
+}
+
+body.dark-mode footer{
+
+    background:#1a1a1a;
+
+    color:#ffffff;
+
+}
+
+/* ===========================
+   Card Headers
+=========================== */
+
+.card-header{
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    border-top-left-radius:20px !important;
+
+    border-top-right-radius:20px !important;
+
+}
+
+/* ===========================
+   Container
+=========================== */
+
+.container{
+
+    animation:fadeIn .8s ease-in-out;
+
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+@media(max-width:992px){
+
+    .card{
+
+        margin-bottom:20px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+    h2{
+
+        font-size:26px;
+
+    }
+
+    h3{
+
+        font-size:22px;
+
+    }
+
+    .navbar-brand{
+
+        font-size:18px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        margin-top:8px;
+
+    }
+
+    .table{
+
+        font-size:14px;
+
+    }
+
+    .login-card{
+
+        width:100%;
+
+    }
+
+    .main-card{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    body{
+
+        font-size:14px;
+
+    }
+
+    .card{
+
+        border-radius:15px;
+
+    }
+
+    .card h2{
+
+        font-size:24px;
+
+    }
+
+}
+/* part5 */
+/* ===========================
+   Premium Dark Theme
+=========================== */
+
+body.dark-mode{
+
+    background:#121212;
+
+    color:#ffffff;
+
+}
+
+body.dark-mode .navbar{
+
+    background:#1b1b1b !important;
+
+}
+
+body.dark-mode .card{
+
+    background:#1f1f1f;
+
+    color:#ffffff;
+
+}
+
+body.dark-mode .card-header{
+
+    color:#ffffff;
+
+}
+
+body.dark-mode .table{
+
+    background:#1f1f1f;
+
+    color:#ffffff;
+
+}
+
+body.dark-mode .table-dark{
+
+    background:#000000;
+
+}
+
+body.dark-mode .btn{
+
+    transition:.3s;
+
+}
+
+/* ===========================
+   Dashboard Card Glow
+=========================== */
+
+.card:hover{
+
+    box-shadow:0 15px 35px rgba(0,123,255,.35);
+
+}
+
+/* ===========================
+   Leaderboard Effects
+=========================== */
+
+.table tbody tr{
+
+    transition:.3s;
+
+}
+
+.table tbody tr:hover{
+
+    transform:scale(1.01);
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#dddddd;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0d6efd;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#084298;
+
+}
+
+body.dark-mode ::-webkit-scrollbar-track{
+
+    background:#222222;
+
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb{
+
+    background:#4facfe;
+
+}
+
+/* ===========================
+   Smooth Transition
+=========================== */
+
+*{
+
+    transition:
+
+        background-color .3s,
+
+        color .3s,
+
+        box-shadow .3s,
+
+        transform .3s;
+
+}
+
+/* ===========================
+   Selection Color
+=========================== */
+
+::selection{
+
+    background:#0d6efd;
+
+    color:#ffffff;
+
+}
+
+/* ===========================
+   Utility Classes
+=========================== */
+
+.text-shadow{
+
+    text-shadow:2px 2px 5px rgba(0,0,0,.2);
+
+}
+
+.rounded-xl{
+
+    border-radius:20px;
+
+}
+
+.shadow-xl{
+
+    box-shadow:0 12px 30px rgba(0,0,0,.20);
+
+}
