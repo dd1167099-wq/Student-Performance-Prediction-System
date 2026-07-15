@@ -907,8 +907,7 @@ def download_csv():
 # Leaderboard
 # ==========================
 
-@app.route("/leaderboard")
-def leaderboard():
+
 
     if "user" not in session:
         return redirect("/login")
